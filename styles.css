@@ -1,0 +1,163 @@
+
+        body {
+            background: #1B1B25;
+            color: #fff;
+            font-family: 'Josefin Sans', sans-serif;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        .separator {
+            width: 30%;
+        }
+        .title {
+            margin-top: 100px;
+            margin-bottom: 10px;
+        }
+        .title a {
+            color: #DB4D57;
+        }
+        .title a:hover {
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .title hr {
+            width: 75%;
+            margin: 20px auto;
+        }
+        .summary {
+            padding: 20px;
+        }
+        .summary p {
+            font-size: 1.6rem;
+            letter-spacing: .2rem;
+            text-align: justify;
+            line-height: 1.6;
+        }
+        .work-experience {
+            padding: 20px;
+        }
+        .work-experience .experience-title {
+            margin-top: 50px;
+        }
+        .work-experience .experience-summary {
+            margin-top: 30px;
+            margin-bottom: 50px;
+        }
+        .work-experience p {
+            font-size: 1.6rem;
+            letter-spacing: .2rem;
+            text-align: justify;
+            line-height: 1.6;
+        }
+        .education {
+            padding: 20px;
+        }
+        .education .education-title {
+            margin-top: 50px;
+        }
+        .education .education-summary {
+            margin-top: 30px;
+            margin-bottom: 50px;
+        }
+        .education p {
+            font-size: 1.6rem;
+            letter-spacing: .2rem;
+            text-align: justify;
+            line-height: 1.6;
+        }
+        .projects {
+            padding: 20px;
+        }
+        .projects .project-title {
+            margin-top: 50px;
+        }
+        .projects .project-summary {
+            margin-top: 30px;
+            margin-bottom: 50px;
+        }
+        .projects p {
+            font-size: 1.6rem;
+            letter-spacing: .2rem;
+            text-align: justify;
+            line-height: 1.6;
+        }
+        .contact-info {
+            margin-top: 20px;
+            font-size: 1.4rem;
+        }
+        .tech-icons {
+            font-size: 3rem;
+            margin: 10px;
+        }
+        .section-spacing {
+            margin-bottom: 60px;
+        }
+        .row {
+            margin-left: -15px;
+            margin-right: -15px;
+        }
+        .col-md-10.col-md-offset-1 {
+            width: 83.33333333%;
+            margin-left: 8.33333333%;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+        /* Ensure proper text alignment for skill columns */
+        .summary .row p,
+        .summary .col-md-3 p,
+        .summary .col-sm-3 p {
+            text-align: left;
+            font-size: 1.4rem;
+        }
+        /* Center align headings */
+        h1, h2, h3 {
+            text-align: center;
+            font-size: 2.4rem;
+        }
+        /* Make list-inline horizontal and style font sizes */
+        .list-inline {
+            padding-left: 0;
+            list-style: none;
+            margin: 10px 0;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .list-inline > li {
+            display: inline-block;
+            font-size: 1.2rem;
+            margin: 0 8px;
+        }
+        /* Uniform font size for contents */
+        h4, p, .contact-info, .summary p, .work-experience p, .education p, .projects p, .summary .row p, .summary .col-md-3 p, .summary .col-sm-3 p {
+            font-size: 1.2rem !important;
+            text-align: center;
+        }
+        /* Left align job titles and company info */
+        .experience-title h3,
+        .education-title h3,
+        .project-title h3 {
+            text-align: left;
+        }
+        .experience-title h4,
+        .education-title h4,
+        .project-title h4,
+        .experience-title h5,
+        .education-title h5,
+        .project-title h5 {
+            text-align: left;
+        }
+        /* Right align dates */
+        .experience-title .col-md-3 h3,
+        .education-title .col-md-3 h3,
+        .project-title .col-md-3 h3 {
+            text-align: right;
+        }
